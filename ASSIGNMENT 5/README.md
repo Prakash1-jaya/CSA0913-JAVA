@@ -1,14 +1,13 @@
 # Programming in Java – Assignment 5 (CO5)
 ## Data Persistence Engineering – Files, Serialization & Databases
 
-**Student Name:** Kattiripalli Dhanush  
-**Register Number:** 192311094  
+**Student Name:** M. JAYA PRAKASH NARAYANA RADDY  
+**Register Number:** 192425268  
 **Course:** Programming in Java (CSA09)  
 **Course Outcome:** CO5 – Java I/O Streams, Serialization, and JDBC Persistence Engineering  
 **Degree / Department:** B.Tech Computer Science & Engineering  
 **Institution:** SIMATS Engineering, Saveetha Institute of Medical and Technical Sciences  
 **Total Marks:** 50 / 50 Marks (Part A: 25 Marks, Part B: 25 Marks)  
-**GitHub Repository:** [https://github.com/Dhanushssmb/java.git](https://github.com/Dhanushssmb/java.git)  
 
 ---
 
