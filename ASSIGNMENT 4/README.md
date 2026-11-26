@@ -7,10 +7,8 @@
 **Course Outcome:** CO4 – Applets, the event delegation model, listeners and adapter classes, inner and anonymous classes, AWT components and controls, layout managers, menus and dialogs, Swing components and GUI–JDBC integration (Sessions 49–56)  
 **Nature of Assignment:** Individual  
 **Total Marks:** 50 Marks  
-**Student Name:** Kattiripalli Dhanush  
-**Register Number:** 192311094  
-**GitHub Username:** Dhanushssmb  
-**GitHub Repository:** [https://github.com/Dhanushssmb/java.git](https://github.com/Dhanushssmb/java.git)  
+**Student Name:** M. JAYAQ PRAKASH NARAYANA REDDY 
+**Register Number:** 192425268
 **Java Version:** `java version "27.0.1.0.3" 2026-10-25` (Oracle Corporation)  
 **MySQL Server:** `MySQL Server 8.0.40` on localhost:3306  
 
