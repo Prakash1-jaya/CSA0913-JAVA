@@ -2,14 +2,11 @@
 
 **Course Title:** Java Programming  
 **Course Outcome:** CO3 – Exception handling (hierarchy, checked/unchecked, try-catch-finally, user-defined exceptions, chaining, try-with-resources, debugging) and Multithreading (thread life cycle, Thread and Runnable, thread methods, synchronization, deadlock, inter-thread communication, Executor framework, Callable and Future, and concurrent collections).  
-**Student Name:** Kattiripalli Dhanush  
-**Register Number:** 192311094  
-**GitHub Username:** Dhanushssmb  
-**Repository:** [https://github.com/Dhanushssmb/java.git](https://github.com/Dhanushssmb/java.git)  
+**Student Name:** M. JAYA PRAKASH NARAYANA REDDY  
+**Register Number:** 192425268 
 **Execution Mode:** Individual Execution (Fulfilling both Student A – Design/Architecture and Student B – Testing/Experiments/Tracing tracks across all seven questions)  
 **Java Environment:** Java SE 27 (build 27.0.1.0.3+1-2, mixed mode, sharing)  
 **Operating System:** Microsoft Windows 11 (64-bit AMD64)  
-**Assignment Report PDF:** [Assignment3-Report.pdf](./Report/Assignment3-Report.pdf)  
 
 ---
 
